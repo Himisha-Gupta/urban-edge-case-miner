@@ -103,11 +103,6 @@ python -m edge_miner audit --run runs/nuscenes-dinov2 \
 
 The audit writes `audit_metrics.json` with verified hits and a precision range that accounts for unreviewed or uncertain clips. When every decision is resolved the bounds coincide. This audit covers precision within the two review queues. It cannot estimate recall over the rest of the dataset.
 
-## What to show in an interview
-
-- Compare the two rankers at the same review budget. Share real metrics only after running the real dataset and report both the denominator and unresolved count.
-- Walk through a hard negative or false positive. Use its frame strip and note what camera appearance, incomplete tracks, or the fixed corridor got wrong.
-
 ## Publish to GitHub
 
 Create an empty repository named `urban-edge-case-miner` in GitHub. Run these commands from the extracted project directory and replace `YOUR_USERNAME`:
